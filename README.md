@@ -18,8 +18,8 @@ is reserved for the group's final evaluation.
 | Student | Assigned model(s) |
 | --- | --- |
 | Clairice Lou | Random Forest (bagging) and Gradient Boosting (boosting) |
-| Maddie Emert | [Add confirmed assignment] |
-| Syd Nguyen | [Add confirmed assignment] |
+| Maddie Emert | Neural Network |
+| Syd Nguyen | Penalized linear model and Support Vector Machine |
 
 ## Individual notebooks
 
