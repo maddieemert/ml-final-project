@@ -41,6 +41,8 @@ The project uses Python and Jupyter notebooks (`.ipynb`) in Google Colab. The no
 ├── README.md
 ├── Data/
 │   └── HMS_reporting_set.csv
+│   └── HMS_dev_set.csv
 └── NOTEBOOKS/
     └── DS4021_individual_finalproject.ipynb
+    └── DS4021_individual_finalproject_neural_network.ipynb
 ```
