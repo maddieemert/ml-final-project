@@ -45,4 +45,5 @@ The project uses Python and Jupyter notebooks (`.ipynb`) in Google Colab. The no
 └── NOTEBOOKS/
     └── DS4021_individual_finalproject.ipynb
     └── DS4021_individual_finalproject_neural_network.ipynb
+    └── DS4021_individual_finalproject_logistic_svm.ipynb
 ```
