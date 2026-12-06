@@ -25,7 +25,6 @@ The tree below shows the final repository structure.
 │   ├── DS4021_individual_finalproject.ipynb
 │   ├── DS4021_individual_finalproject_logistic_and_svm.ipynb
 │   ├── DS4021_individual_finalproject_neural_network.ipynb
-│   ├── README.md
 │   ├── descriptive_analysis.ipynb
 │   └── final_reporting_set_evaluation.ipynb
 ├── OUTPUT/
