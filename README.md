@@ -23,7 +23,7 @@ is reserved for the group's final evaluation.
 
 ## Individual notebooks
 
-The final individual modeling notebooks will be in `NOTEBOOKS/`.
+NOTEBOOKS/ contains the three individual modeling notebooks, the descriptive analysis notebook, and the final reporting-set evaluation notebook.
 Each notebook includes instructions for obtaining the development
 data and running the analysis in Google Colab.
 
