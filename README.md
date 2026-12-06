@@ -12,7 +12,7 @@ The project uses Python 3.13.18 and Jupyter notebooks (`.ipynb`) in Google Colab
 
 ## Repository contents
 
-The tree below shows the planned final structure. The descriptive analysis notebook, final evaluation notebook, `OUTPUT/` folder, and final report are pending upload.
+The tree below shows the final repository structure.
 
 ```text
 .
